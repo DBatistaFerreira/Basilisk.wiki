@@ -1,1 +1,2 @@
-Welcome to the Basilisk wiki!
+## General Information
+https://github.com/Pwnagebird/Basilisk/wiki/General-Information-of-Project-Basilisk
