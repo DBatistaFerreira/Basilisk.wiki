@@ -16,8 +16,8 @@
 ## Project Members and Information
 
 1 - Daniel Batista-Ferreira
-Role: Team Lead
-GitHub: Pwnagebird
+* Role: Team Lead
+* GitHub: Pwnagebird
 
 2 - Jake Bedard
 Role: Tech Lead
