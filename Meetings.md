@@ -5,7 +5,7 @@
 ## Scrum Notes
 
 ### Initial Scrum (30 min)
-Not Attended: Luigi(Personal)
+Absent: Luigi(Personal)
 
 * We assigned every ones roles of Front End Dev(3), Back End Dev(3), QA/General Dev(2). Can see your roles on the general information page. Tech Lead(1) and Team Lead(1) were voted before. 
 * We talked about the GitHub Wiki and what were are using it for.
