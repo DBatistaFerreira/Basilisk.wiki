@@ -22,35 +22,35 @@
 * GitHub: Clearedkinkajou 
 
 ## 3 - Cristian Aldea
-* Role:
+* Role: QA/General Developer 
 * GitHub: TheGreatMarkus
 
 ## 4 - Gregory Cao
-* Role:
+* Role: Back End Developer 
 * GitHub: CaoGreg
 
 ## 5 - Cong Vinh Vu
-* Role: 
+* Role: Front End Developer 
 * GitHub: Cvu1998
 
 ## 6 - Michael Shuhaibar
-* Role:
+* Role: QA/General Developer 
 * GitHub: Cottonswab
 
 ## 7 - Nick Eliopoulos
-* Role:
+* Role: Back End Developer 
 * GitHub: Debnam
 
 ## 8 - Najim Ghafourzadeh
-* Role:
+* Role: Front End Developer 
 * GitHub:  najimgh
 
 ## 9 - Michael Teolis
-* Role:
+* Role: Back End Developer 
 * GitHub: mteolis
 
 ## 10 - Luigi Besani Urena
-* Role:
+* Role: Front End Developer 
 * GitHub:
 
 # Project Requirements 
