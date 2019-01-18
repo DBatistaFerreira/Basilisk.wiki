@@ -56,10 +56,10 @@
 ## Project Requirements 
 
 ### Mandatory Requirements
-a) Twitter like
-b) Posting Tweets
-c) "Like" a tweet
-d) Follow a user
+* Twitter like
+* Posting Tweets
+* "Like" a tweet
+* Follow a user
 
 ### Extra Requirements
 ...
@@ -70,45 +70,45 @@ d) Follow a user
 
 ## Roles
 1 - Team Lead 
-	• Provides guidance, instruction, direction and leadership to a group of individuals (the team) for the purpose of achieving a key result or group of aligned results
-	• Plan and lead meetings
-	• Project Planning
-	• Development 
-	• Deployment with Tech Lead
-	• Talking with the Professor/TA
+	* Provides guidance, instruction, direction and leadership to a group of individuals (the team) for the purpose of achieving a key result or group of aligned results
+	* Plan and lead meetings
+	* Project Planning
+	* Development 
+	* Deployment with Tech Lead
+	* Talking with the Professor/TA
 
 2 - Technical Lead 
-	• Responsible for the overall planning, execution and success of complex software solutions to meet customer's needs.
-	• Project Planning
-	• Development
-	• Deployment with Team Lead
-	• If developers have technical issues or questions will consult tech lead.
+	* Responsible for the overall planning, execution and success of complex software solutions to meet customer's needs.
+	* Project Planning
+	* Development
+	* Deployment with Team Lead
+	* If developers have technical issues or questions will consult tech lead.
 
 3 - Front End Developer 
-	• Development of the front end of the application
-	• Completing issues, and reviewing PR's of Front End related issues 
+	* Development of the front end of the application
+	* Completing issues, and reviewing PR's of Front End related issues 
 
 4 - Back End Developer 
-	• Development of the back end of the application
-	• Completing issues, and reviewing PR's of Back End related issues
+	* Development of the back end of the application
+	* Completing issues, and reviewing PR's of Back End related issues
 
 5 - QA/General Developer 
-	• Development of smaller issues either to back end or front end of the application
-	• Completing issues, and reviewing PR's of issues
-	• Completing the QA Tests for tickets 
-	• Finding bugs and reporting them to team lead or technical lead
+	* Development of smaller issues either to back end or front end of the application
+	* Completing issues, and reviewing PR's of issues
+	* Completing the QA Tests for tickets 
+	* Finding bugs and reporting them to team lead or technical lead
 
 
 ## Meetings Information 
 
 Project Planning (In Person) - Project Planners and anyone else that wants to join and contribute 
-Duration: 1.5hr
-Before the sprint, the project planning team will create issues for the backlog and what needs to be done for the project
+* Duration: 1.5hr
+* Before the sprint, the project planning team will create issues for the backlog and what needs to be done for the project
 
 Sprint Planning (Discord) - EVERYONE
-Duration: 1hr
-At the beginning of the sprint, we all sit down as a group and plan our entire sprint. The entire team agrees to complete a set of product backlog items. We assign people their tasks, and set a level of difficulty for each task.
+* Duration: 1hr
+* At the beginning of the sprint, we all sit down as a group and plan our entire sprint. The entire team agrees to complete a set of product backlog items. We assign people their tasks, and set a level of difficulty for each task.
 	
 Sprint Retrospective (Discord) - EVERYONE
-Duration: 1hr
-At the end of the sprint, we will get together and just go through what we completed, What was positive, what was negative, what can we improve on and if anyone has questions. We will also demo basically what we have right now.
+* Duration: 1hr
+* At the end of the sprint, we will get together and just go through what we completed, What was positive, what was negative, what can we improve on and if anyone has questions. We will also demo basically what we have right now.
