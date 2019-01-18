@@ -67,9 +67,33 @@
 ...
 
 ## Project Technical Information
+### Built On Maven
+* Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information
+* Dependency Manager 
 
+### Built with Spring Initializer
+* To initialize the beginning of our project
+* Will initialize our POM.xml file.
+
+### Programmed in Java with IntelliJ
+* Great IDE for Spring 
+* Professional Edition free for students!
+* Sonar lint plugin for good programming practices
+
+### Communications with Discord
+* GitHub notifications
+* General project discussions
+* Meetings with and without screen sharing
+* Programming with communication!
+
+### Project Management with GitHub and Git
+* Will use a project for each sprint 
+* * Kanban board for each sprint
+* Documentation will be used on the GitHub Project Wiki
+
+### Architectural Design 
 ## Roles
-1 - Team Lead 
+### 1 - Team Lead 
 * Provides guidance, instruction, direction and leadership to a group of individuals (the team) for the purpose of achieving a key result or group of aligned results
 * Plan and lead meetings
 * Project Planning
@@ -77,22 +101,22 @@
 * Deployment with Tech Lead
 * Talking with the Professor/TA
 
-2 - Technical Lead 
+### 2 - Technical Lead 
 * Responsible for the overall planning, execution and success of complex software solutions to meet customer's needs.
 * Project Planning
 * Development
 * Deployment with Team Lead
 * If developers have technical issues or questions will consult tech lead.
 
-3 - Front End Developer 
+### 3 - Front End Developer 
 * Development of the front end of the application
 * Completing issues, and reviewing PR's of Front End related issues 
 
-4 - Back End Developer 
+### 4 - Back End Developer 
 * Development of the back end of the application
 * Completing issues, and reviewing PR's of Back End related issues
 
-5 - QA/General Developer 
+### 5 - QA/General Developer 
 * Development of smaller issues either to back end or front end of the application
 * Completing issues, and reviewing PR's of issues
 * Completing the QA Tests for tickets 
