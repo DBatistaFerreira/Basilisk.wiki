@@ -46,7 +46,7 @@ General Notes from Team Lead
 ## 2 - Sprint Planning
 ... 
 
-## 3 - Sprint Planning 
+## 3 - Sprint Retrospective
 ...
 
 ## Scrum Notes 
@@ -59,7 +59,7 @@ General Notes from Team Lead
 ## 2 - Sprint Planning 
 ...
 
-## 3 - Sprint Planning
+## 3 - Sprint Retrospective
 ... 
 
 ## Scrum Notes
@@ -72,7 +72,7 @@ General Notes from Team Lead
 ## 2 - Sprint Planning 
 ...
 
-## 3 - Sprint Planning 
+## 3 - Sprint Retrospective
 ...
 
 ## Scrum Notes
@@ -85,7 +85,7 @@ General Notes from Team Lead
 ## 2 - Sprint Planning
 ...
 
-## 3 - Sprint Planning
+## 3 - Sprint Retrospective
 ...
 
 ## Scrum Notes
