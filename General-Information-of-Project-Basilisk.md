@@ -13,43 +13,43 @@
 
 ## Project Members and Information
 
-1 - Daniel Batista-Ferreira
+### 1 - Daniel Batista-Ferreira
 * Role: Team Lead
 * GitHub: Pwnagebird
 
-2 - Jake Bedard
+### 2 - Jake Bedard
 * Role: Tech Lead
 * GitHub: Clearedkinkajou 
 
-3 - Cristian Aldea
+### 3 - Cristian Aldea
 * Role:
 * GitHub: TheGreatMarkus
 
-4 - Gregory Cao
+### 4 - Gregory Cao
 * Role:
 * GitHub: CaoGreg
 
-5 - Cong Vinh Vu
+### 5 - Cong Vinh Vu
 * Role: 
 * GitHub: Cvu1998
 
-6 - Michael Shuhaibar
+### 6 - Michael Shuhaibar
 * Role:
 * GitHub: Cottonswab
 
-7 - Nick Eliopoulos
+### 7 - Nick Eliopoulos
 * Role:
 * GitHub: Debnam
 
-8 - Najim Ghafourzadeh
+### 8 - Najim Ghafourzadeh
 * Role:
 * GitHub:  najimgh
 
-9 - Michael Teolis
+### 9 - Michael Teolis
 * Role:
 * GitHub: mteolis
 
-10 - Luigi Besani Urena
+### 10 - Luigi Besani Urena
 * Role:
 * GitHub:
 
