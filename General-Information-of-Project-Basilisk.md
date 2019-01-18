@@ -92,6 +92,62 @@
 * Documentation will be used on the GitHub Project Wiki
 
 ### Architectural Design 
+* So the general idea of MVC is to have no coupling with each layer. The view would communicate with the back end with HTTP Requests  and the back end Controllers would be just an API.  I worked a lot with MVC at my internship but we just can't do this if we have Vaadin. MVP comes in and saves us from this.
+
+* MVP couples the View and the Presenter in a weird way. We discussed how we can decouple it as best as possible so we can have a proper hierarchy of design.
+
+* We have not made any actual project planning development decisions. I cannot stress that enough because I want everyone to have their say in that.  I want everyone to be able to discuss what ideas they have, and what they want things to do and look like.
+
+* For the actual hierarchy of design, Jake and I needed to veto these decisions and have a clear idea if we want to start this as soon as possible. But we both want your feedback so we can approve it as needed! In the first sprint, things can change like crazy, if we need to couple things more or decouple other things. 
+
+* So for our example so I can better explain it to you I will use 5 classes. So lets look at the MODEL-VIEW-PRESENTER
+
+## Model
+_User.java_
+* This would be our POJO. Would have absolutely no functionality except the variables and getters and setters. This is simply our information about the object User
+
+_UserRepository.java_
+* This will extend JpaRespository from Spring. 
+`public interface UserRepository extends JpaRepository<User, Long> {
+
+    List<Customer> findByLastNameStartsWithIgnoreCase(String lastName);
+}`
+
+## View
+_ProfileView.java_
+* This would be annotated with the Vaadin annotation @Route("Profile"). So when we connect to our website  (localhost:8080/profile) this View will show!
+
+* This is our front end component. This is our html but in Java. So each webpage we will need will have its own View.java class. With Spring with will Autowire our ProfilePresenter! So this will allow it to already be loaded in with the class and be able to use the methods. 
+
+* No need to create the ProfilePresenter object. It will be in the constructor of ProfileView(ProfilePresenter presenter) and you can use all of the presenters me
+
+* Our view will have the different listeners (internal or external to the class). All these listeners will do is call its associated Presenter method
+
+* This will ultimately be the database for User. With whatever database we decide to use, it will auto generate  the tables for us. Each User will have one of its variables annotated with @Id and that will be the id in the table for that user. It can be anything, Long, String, Int. In our User class we just defined a Long ID and annotated it with the @Id
+
+## Presenter
+_ProfilePresenter.java_
+* This method, will simply be a communication link. We will do 3 things in these presenter classes
+1. Grab the data (if there is from front end)
+2. Log what is going on in our program
+3. Call the Service class to deal with back end 
+4. (OPTIONAL) This methods can return things to the front end or not.
+
+_UserService.java _
+* This will be our actual back end that deals with everything for user. This will have our CRUD operations (Create, Read, Update, Delete) (so the repository of user will be autowired into the class) It will have also every other method that the User Object needs.
+
+* So we defined 5 classes to make an entire web page.
+1. ProfileView - loads the webpage on localhost:8080/profile
+2. ProfilePresenter - retrieve, log, call services
+3. User - Our model 
+4. UserRepository - Our models DB
+5. UserService - Our back end element to deal with the object user
+
+* So let us have an example!
+
+* Jake clicks on the change name button on the webpage and inputs a new name of "Dancing Banana Man" and presses the save button (all theoretical), The ProfilePresenter listens to the save button click and gets all happy, and then calls the method profilePresenter.changeProfileUserName(String foo), this method will log that the user is changing his name and when it is sucessfully done. The presenter method will call the UserService and update the user. The presenter will then reload the view when it is finished updating. Then Jake will now be "Dancing Banana Man" on his profile
+This was a totally theoretical example and has nothing to do with our actual project and is missing some important aspects but hopefully it helps to understand the design
+
 ## Roles
 ### 1 - Team Lead 
 * Provides guidance, instruction, direction and leadership to a group of individuals (the team) for the purpose of achieving a key result or group of aligned results
