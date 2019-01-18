@@ -88,7 +88,7 @@
 
 ### Project Management with GitHub and Git
 * Will use a project for each sprint 
-* * Kanban board for each sprint
+  * Kanban board for each sprint
 * Documentation will be used on the GitHub Project Wiki
 
 ### Architectural Design 
