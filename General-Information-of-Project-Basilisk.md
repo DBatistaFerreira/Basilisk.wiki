@@ -1,5 +1,3 @@
-# Project Basilisk General Information
-
 ## What We Are Using
 
 ### Accounts
@@ -20,40 +18,40 @@
 * GitHub: Pwnagebird
 
 2 - Jake Bedard
-Role: Tech Lead
-GitHub: Clearedkinkajou 
+* Role: Tech Lead
+* GitHub: Clearedkinkajou 
 
 3 - Cristian Aldea
-Role:
-GitHub: TheGreatMarkus
+* Role:
+* GitHub: TheGreatMarkus
 
 4 - Gregory Cao
-Role:
-GitHub: CaoGreg
+* Role:
+* GitHub: CaoGreg
 
 5 - Cong Vinh Vu
-Role: 
-GitHub: Cvu1998
+* Role: 
+* GitHub: Cvu1998
 
 6 - Michael Shuhaibar
-Role:
-GitHub: Cottonswab
+* Role:
+* GitHub: Cottonswab
 
 7 - Nick Eliopoulos
-Role:
-GitHub: Debnam
+* Role:
+* GitHub: Debnam
 
 8 - Najim Ghafourzadeh
-Role:
-GitHub:  najimgh
+* Role:
+* GitHub:  najimgh
 
 9 - Michael Teolis
-Role:
-GitHub: mteolis
+* Role:
+* GitHub: mteolis
 
 10 - Luigi Besani Urena
-Role:
-GitHub:
+* Role:
+* GitHub:
 
 ## Project Requirements 
 
