@@ -1,97 +1,97 @@
-## What We Are Using
+# What We Are Using
 
-### Accounts
+## Accounts
 - GitHub
 - IntelliJ (Concordia Student Email to Get Professional)
 - Discord 
 
-### Programs
+## Programs
 - IntelliJ (Great IDE) 
 
-### Java Version
+## Java Version
 - Java 11
 
-## Project Members and Information
+# Project Members and Information
 
-### 1 - Daniel Batista-Ferreira
+## 1 - Daniel Batista-Ferreira
 * Role: Team Lead
 * GitHub: Pwnagebird
 
-### 2 - Jake Bedard
+## 2 - Jake Bedard
 * Role: Tech Lead
 * GitHub: Clearedkinkajou 
 
-### 3 - Cristian Aldea
+## 3 - Cristian Aldea
 * Role:
 * GitHub: TheGreatMarkus
 
-### 4 - Gregory Cao
+## 4 - Gregory Cao
 * Role:
 * GitHub: CaoGreg
 
-### 5 - Cong Vinh Vu
+## 5 - Cong Vinh Vu
 * Role: 
 * GitHub: Cvu1998
 
-### 6 - Michael Shuhaibar
+## 6 - Michael Shuhaibar
 * Role:
 * GitHub: Cottonswab
 
-### 7 - Nick Eliopoulos
+## 7 - Nick Eliopoulos
 * Role:
 * GitHub: Debnam
 
-### 8 - Najim Ghafourzadeh
+## 8 - Najim Ghafourzadeh
 * Role:
 * GitHub:  najimgh
 
-### 9 - Michael Teolis
+## 9 - Michael Teolis
 * Role:
 * GitHub: mteolis
 
-### 10 - Luigi Besani Urena
+## 10 - Luigi Besani Urena
 * Role:
 * GitHub:
 
-## Project Requirements 
+# Project Requirements 
 
-### Mandatory Requirements
+## Mandatory Requirements
 * Twitter like
 * Posting Tweets
 * "Like" a tweet
 * Follow a user
 
-### Extra Requirements
+## Extra Requirements
 ...
 ...
 ...
 
-## Project Technical Information
-### Built On Maven
+# Project Technical Information
+## Built On Maven
 * Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information
 * Dependency Manager 
 
-### Built with Spring Initializer
+## Built with Spring Initializer
 * To initialize the beginning of our project
 * Will initialize our POM.xml file.
 
-### Programmed in Java with IntelliJ
+## Programmed in Java with IntelliJ
 * Great IDE for Spring 
 * Professional Edition free for students!
 * Sonar lint plugin for good programming practices
 
-### Communications with Discord
+## Communications with Discord
 * GitHub notifications
 * General project discussions
 * Meetings with and without screen sharing
 * Programming with communication!
 
-### Project Management with GitHub and Git
+## Project Management with GitHub and Git
 * Will use a project for each sprint 
   * Kanban board for each sprint
 * Documentation will be used on the GitHub Project Wiki
 
-### Architectural Design 
+# Architectural Design 
 * So the general idea of MVC is to have no coupling with each layer. The view would communicate with the back end with HTTP Requests  and the back end Controllers would be just an API.  I worked a lot with MVC at my internship but we just can't do this if we have Vaadin. MVP comes in and saves us from this.
 
 * MVP couples the View and the Presenter in a weird way. We discussed how we can decouple it as best as possible so we can have a proper hierarchy of design.
@@ -148,8 +148,8 @@ _UserService.java _
 * Jake clicks on the change name button on the webpage and inputs a new name of "Dancing Banana Man" and presses the save button (all theoretical), The ProfilePresenter listens to the save button click and gets all happy, and then calls the method profilePresenter.changeProfileUserName(String foo), this method will log that the user is changing his name and when it is sucessfully done. The presenter method will call the UserService and update the user. The presenter will then reload the view when it is finished updating. Then Jake will now be "Dancing Banana Man" on his profile
 This was a totally theoretical example and has nothing to do with our actual project and is missing some important aspects but hopefully it helps to understand the design
 
-## Roles
-### 1 - Team Lead 
+# Roles
+## 1 - Team Lead 
 * Provides guidance, instruction, direction and leadership to a group of individuals (the team) for the purpose of achieving a key result or group of aligned results
 * Plan and lead meetings
 * Project Planning
@@ -157,29 +157,29 @@ This was a totally theoretical example and has nothing to do with our actual pro
 * Deployment with Tech Lead
 * Talking with the Professor/TA
 
-### 2 - Technical Lead 
+## 2 - Technical Lead 
 * Responsible for the overall planning, execution and success of complex software solutions to meet customer's needs.
 * Project Planning
 * Development
 * Deployment with Team Lead
 * If developers have technical issues or questions will consult tech lead.
 
-### 3 - Front End Developer 
+## 3 - Front End Developer 
 * Development of the front end of the application
 * Completing issues, and reviewing PR's of Front End related issues 
 
-### 4 - Back End Developer 
+## 4 - Back End Developer 
 * Development of the back end of the application
 * Completing issues, and reviewing PR's of Back End related issues
 
-### 5 - QA/General Developer 
+## 5 - QA/General Developer 
 * Development of smaller issues either to back end or front end of the application
 * Completing issues, and reviewing PR's of issues
 * Completing the QA Tests for tickets 
 * Finding bugs and reporting them to team lead or technical lead
 
 
-## Meetings Information 
+# Meetings Information 
 
 Project Planning (In Person) - Project Planners and anyone else that wants to join and contribute 
 * Duration: 1.5hr
