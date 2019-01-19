@@ -1,3 +1,4 @@
+## Design
 * So the general idea of MVC is to have no coupling with each layer. The view would communicate with the back end with HTTP Requests  and the back end Controllers would be just an API.  I worked a lot with MVC at my internship but we just can't do this if we have Vaadin. MVP comes in and saves us from this.
 
 * MVP couples the View and the Presenter in a weird way. We discussed how we can decouple it as best as possible so we can have a proper hierarchy of design.
