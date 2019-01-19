@@ -1,4 +1,3 @@
-# Sprint 1 
 ## 1 - Project Planning
 ...
 
