@@ -1,5 +1,5 @@
 * [General Information](https://github.com/Pwnagebird/Basilisk/wiki/General-Information-of-Project-Basilisk)
   * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
-  * [Testing](https://github.com/Pwnagebird/Basilisk/wiki/Testing)
+  * [Formatting](https://github.com/Pwnagebird/Basilisk/wiki/Formatting)
 * [Database](https://github.com/Pwnagebird/Basilisk/wiki/Database)
-* [Formatting](https://github.com/Pwnagebird/Basilisk/wiki/Formatting)
+* [Testing](https://github.com/Pwnagebird/Basilisk/wiki/Testing)
