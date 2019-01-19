@@ -33,4 +33,6 @@ Sprint Retrospective (Discord) - EVERYONE
  
 ### [Architectural Design](https://github.com/Pwnagebird/Basilisk/wiki/Architectural-Design)
 
+### [Formatting](https://github.com/Pwnagebird/Basilisk/wiki/Formatting)
+
 ### [Roles](https://github.com/Pwnagebird/Basilisk/wiki/Roles)
