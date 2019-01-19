@@ -2,7 +2,7 @@
 
 ## Accounts
 - GitHub
-- IntelliJ (Concordia Student Email to Get Professional)
+- IntelliJ (Use your Concordia Email at https://www.jetbrains.com/student/ to get the professional version)
 - Discord 
 
 ## Programs
