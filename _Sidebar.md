@@ -5,6 +5,7 @@
   * [Architectural Design](https://github.com/Pwnagebird/Basilisk/wiki/Architectural-Design)
   * [Roles](https://github.com/Pwnagebird/Basilisk/wiki/Roles)
 * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
+  * [Pre-Sprint](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-1)
   * [Sprint 1](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-1)
   * [Sprint 2](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-2)
   * [Sprint 3](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-3)
