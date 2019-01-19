@@ -1,5 +1,5 @@
 * [General Information](https://github.com/Pwnagebird/Basilisk/wiki/General-Information-of-Project-Basilisk)
-  * [Formatting](https://github.com/Pwnagebird/Basilisk/wiki/Formatting)
+     * [Formatting](https://github.com/Pwnagebird/Basilisk/wiki/Formatting)
   * [Project Members and Information](https://github.com/Pwnagebird/Basilisk/wiki/Project-Members-and-Information)
   * [Project Technical Information](https://github.com/Pwnagebird/Basilisk/wiki/Project-Technical-Information)
   * [Architectural Design](https://github.com/Pwnagebird/Basilisk/wiki/Architectural-Design)
