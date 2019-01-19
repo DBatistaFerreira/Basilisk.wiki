@@ -1,9 +1,9 @@
 # Commits
 # Issues
 ### What Needs To Be Done
-* As a customer, I need to know my developers are running tests on the application
+* A list, in point form, of all the things that need to be completed in the issue
 ### Acceptance Criteria
-* ApplicationTest.java class is created
+* A list, in point form, of all the things that should have been removed, created, and/or refactored
 Unit Test for the application running works
 ### Technical Information
-* Use JUNIT and Mockito to design the test class
+* A list, in point form, of things that needed to be added such as dependencies and modules
