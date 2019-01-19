@@ -13,7 +13,7 @@
 
 # [Project Members and Information](https://github.com/Pwnagebird/Basilisk/wiki/Project-Members-and-Information)
 
-[Project Requirements](https://github.com/Pwnagebird/Basilisk/wiki/Project-Requirements)
+# [Project Requirements](https://github.com/Pwnagebird/Basilisk/wiki/Project-Requirements)
 
 # Project Technical Information
 ## Built On Maven
