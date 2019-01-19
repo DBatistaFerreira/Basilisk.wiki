@@ -7,7 +7,7 @@
 [Sprint 4](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-4)
 # Pre-Sprint
 
-**This is all the notes and things that were said during the meetings**
+**This is all the notes and things that were said during the meeting**
 
 ## Scrum Notes
 
