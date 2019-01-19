@@ -2,6 +2,7 @@
   * [Formatting](https://github.com/Pwnagebird/Basilisk/wiki/Formatting)
   * [Project Members and Information]()
   * [Project Technical Information]()
+  * [Architectural Design]()
 * [Database](https://github.com/Pwnagebird/Basilisk/wiki/Database)
 * [Testing](https://github.com/Pwnagebird/Basilisk/wiki/Testing)
 * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
