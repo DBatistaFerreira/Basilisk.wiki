@@ -2,3 +2,4 @@
   * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
   * [Testing](https://github.com/Pwnagebird/Basilisk/wiki/Testing)
 * [Database](https://github.com/Pwnagebird/Basilisk/wiki/Database)
+* [Formatting](https://github.com/Pwnagebird/Basilisk/Formatting)
