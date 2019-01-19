@@ -6,7 +6,7 @@
 ### Body
 * A list, in point form, of all the things that were done in the commit
 # Issues
-* Title should always have a tag
+* Title should always have a tag e.g. BASK1
 ### What Needs To Be Done
 * A list, in point form, of all the things that need to be completed in the issue
 ### Acceptance Criteria
