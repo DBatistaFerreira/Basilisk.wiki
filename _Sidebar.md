@@ -3,6 +3,7 @@
   * [Project Members and Information]()
   * [Project Technical Information]()
   * [Architectural Design]()
+  * [Roles]()
 * [Database](https://github.com/Pwnagebird/Basilisk/wiki/Database)
 * [Testing](https://github.com/Pwnagebird/Basilisk/wiki/Testing)
 * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
