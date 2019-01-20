@@ -3,7 +3,7 @@
   * [Project Members and Information](https://github.com/Pwnagebird/Basilisk/wiki/Project-Members-and-Information)
   * [Project Technical Information](https://github.com/Pwnagebird/Basilisk/wiki/Project-Technical-Information)
   * [Architectural Design](https://github.com/Pwnagebird/Basilisk/wiki/Architectural-Design)
-  * [Roles](https://github.com/Pwnagebird/Basilisk/wiki/Roles)
+  * [Role Description](https://github.com/Pwnagebird/Basilisk/wiki/Role-Description)
   * [Environment Setup](https://github.com/Pwnagebird/Basilisk/wiki/Setting-Up-Your-Project-Environment)
 * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
   * [Pre-Sprint](https://github.com/Pwnagebird/Basilisk/wiki/Pre-Sprint)
