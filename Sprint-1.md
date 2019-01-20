@@ -158,6 +158,10 @@ And then go to Intellij and OPEN PROJECT just by using the POM.XML file
 
 TOTAL STORY POINTS NON-REPEATS: 26
 
+## Final Message from Team Lead
+* Great meetings everyone! We were very respectful on getting everyone a ticket and understanding each ticket. I really think this is gonna be a great sprint. If you have any problems with cloning the project let me know or the tech lead. Lets do this~!  #GetShitDone
+
+
 # 3 - Sprint Retrospective
 ...
 
