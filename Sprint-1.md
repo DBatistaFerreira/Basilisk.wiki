@@ -120,11 +120,43 @@ TL: Team Lead Notes
 * Honestly, this was a fantastic meeting. I think a lot of great ideas were said and we had great communication and we all had the same focus. Great job everyone. User stories for this sprint will be up tomorrow so we can start coding for this sprint. If you have any questions for this meeting let me know! #GetShitDone
 
 
+# 2 - Sprint Planning (1 Hour Meeting)
+## Date
+* January 19th, 2019
+* 7 to 8pm
 
+## Absent
+Jake Bedard (Personal)
 
+## Rundown
+* Showed everyone how to clone the repository
+* Assigned Tasks to everyone
+* Voted on story points for each task
 
-# 2 - Sprint Planning
-... 
+## Cloning the Repository
+Open Git Bash on a folder
+git clone projectUrl
+Let it clone and then Git Bash the basilisk folder
+git checkout develop
+And then go to Intellij and OPEN PROJECT just by using the POM.XML file
+
+## Assigned Tasks 
+* View the Issue tab or Sprint 1 on projects
+
+## Story Point Breakdown
+
+* Daniel Batista-Ferreira [4] - Will help review code, answer questions, hover, and qa for this sprint
+* Jake Bedard [3] - Will help review code, answer questions, hover, and qa for this sprint
+* Gregory Cao [2]
+* Cristian Aldea [5] - Will help TL and TCL for QA (at least 1 ticket to learn)
+* Michael Shuhaibar [3] - Will help TL and TCL for QA (at least 1 ticket to learn)
+* Cong Vinh Vu [2]
+* Nick Eliopoulos [2] 
+* Najim Ghafourzadeh [5] 
+* Michael Teolis [4]
+* Luigi Besani Urena [3]
+
+TOTAL STORY POINTS NON-REPEATS: 26
 
 # 3 - Sprint Retrospective
 ...
