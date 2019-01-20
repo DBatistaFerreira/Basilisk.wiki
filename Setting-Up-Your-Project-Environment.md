@@ -5,7 +5,7 @@ Here are the steps you need to take to setup the project properly on your device
 2. If you're on Windows:
    - Search for "Edit the system environment variables"
    - Click on "Environment Variables"
-   - Make sure that your PATH variable contains your jdk installation (ex: "C:\Program Files\Java\jdk1.7.0\bin"). If it doesn't, add it.
+   - Make sure that your PATH variable contains your jdk installation (ex: "C:\Program Files\Java\jdk-11.0.2\bin"). If it doesn't, add it.
    - To test if your path was set correctly, log out and back in, open your cmd, and type "javac -version". You should see something like this:
 
 ![](https://i.imgur.com/nNcCZsR.png)
