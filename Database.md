@@ -8,7 +8,4 @@
    * Password = vyeAZKyYGRw2P9V
 4) Click on your table on the left and then run the command.
 
-## Example of Running from Sample 
-
-![hello](http://prntscr.com/ma7qr4)
 
