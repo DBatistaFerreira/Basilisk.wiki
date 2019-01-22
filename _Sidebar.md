@@ -8,7 +8,6 @@
 * [Meetings](https://github.com/Pwnagebird/Basilisk/wiki/Meetings)
   * [Pre-Sprint](https://github.com/Pwnagebird/Basilisk/wiki/Pre-Sprint)
   * [Sprint 1](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-1)
-     * [Sprint Planning] (https://github.com/Pwnagebird/Basilisk/wiki/1---Sprint-Planning)
   * [Sprint 2](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-2)
   * [Sprint 3](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-3)
   * [Sprint 4](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-4)
