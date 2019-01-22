@@ -166,4 +166,12 @@ TOTAL STORY POINTS NON-REPEATS: 26
 ...
 
 # Scrum Notes 
-...
+
+## Scrum 1 (30 Minutes) 
+
+### Date
+* January 23rd, 2019
+* 7:30 to 8:00 pm
+
+### Absent
+### Rundown
