@@ -23,6 +23,8 @@ Here are the steps you need to take to setup the project properly on your device
 7. Refer to this page for connecting to your Github account with SSH: https://help.github.com/articles/connecting-to-github-with-ssh/
 
 8. Open Git Bash (Windows) or the Terminal (Mac OS and Linux) and goto the directory where you want to store the project on your computer. Type the following commands:
+   - git config --global user.name "FIRST_NAME LAST_NAME" // Put in your first and last name
+   - git config --global user.email "example@example.com" // Put in your email address
    - git clone git@github.com:Pwnagebird/Basilisk.git // You'll need to write your SSH passphrase afterwards
    - cd Basilisk // To get into the project directory
    - git checkout develop // A whole bunch of files should now be in your Basilisk project folder.
