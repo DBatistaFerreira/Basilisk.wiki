@@ -174,4 +174,9 @@ TOTAL STORY POINTS NON-REPEATS: 26
 * 7:30 to 8:00 pm
 
 ### Absent
+Luigi Besani Urena (Personal)
+
 ### Rundown
+* Talked about how everyone tickets are going
+* Talked about the priority and how were going to finish the sprint in time
+* Talked about the website design
