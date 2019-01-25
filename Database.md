@@ -9,7 +9,7 @@
 4) Click on your table on the left and then run the command.
 
 
-##Initial DB Save
+## Initial DB Save
 
         User user = new User();
         user.setName("Admin");
