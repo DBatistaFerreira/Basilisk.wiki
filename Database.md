@@ -13,6 +13,8 @@
 
         User user = new User();
         user.setName("Admin");
+                User user = new User();
+        user.setName("Admin");
         user.setUsername("Admin");
         user.setPassword("password");
 
@@ -26,9 +28,9 @@
         user3.setUsername("WizardMasterxx");
         user3.setPassword("youshallnotpass");
 
-        TweetService.createUser(user);
-        TweetService.createUser(user2);
-        TweetService.createUser(user3);
+        UserService.createUser(user);
+        UserService.createUser(user2);
+        UserService.createUser(user3);
 
         Tweet tweet = new Tweet();
         tweet.setRetweets(3);
@@ -81,8 +83,8 @@
         friendList.setFriendList(friends);
         friendList.setNumberOfFriends(friends.size());
 
-        TweetService.createFriendList(friendList);
+        FriendListService.createFriendList(friendList);
 
-        FriendList friendList2 = TweetService.retreiveFriendList(user);
+        FriendList friendList2 = FriendListService.retrieveFriendListByUser(user);
         friendList.getFriendList();
 
