@@ -1,8 +1,13 @@
 # Commits
-* Always make sure you only stage files that you changed and not files that the were auto generated
+Always make sure you only stage files that you changed and not files that the were auto generated
 ## Header
-* Needs a tag, e.g. BASK1, the tag is always the same as the tag in the issue
-* Add a short title that encompasses the main part of the commit
+The header needs to follow the following template: "BASK12 (Issue #32): Title"
+   * Where BASK# is the tag number given by us
+   * issue # is the issue number given by Github:
+
+![](https://i.imgur.com/qmticza.png)
+
+* the title describes the general changes of the commit.
 ## Body
 * A list, in point form, of all the things that were done in the commit
 # Issues
