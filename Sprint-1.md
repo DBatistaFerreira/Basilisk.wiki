@@ -180,3 +180,20 @@ Luigi Besani Urena (Personal)
 * Talked about how everyone tickets are going
 * Talked about the priority and how were going to finish the sprint in time
 * Talked about the website design
+
+## Scrum 2 (30 Minutes)
+
+### Date 
+* January 27th, 2019
+* 9:30 to 10:00pm
+
+### Absent
+
+## Rundown
+* Sprint 1 Deliverable
+* Team Lead General Notes
+* Tickets Left
+* Our Next Meetings
+* Discussions
+* Questions
+
