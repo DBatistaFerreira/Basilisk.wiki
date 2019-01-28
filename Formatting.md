@@ -24,7 +24,7 @@ The header needs to follow the following template: "BASK1 (Issue #1): Title"
 A detailed list, in point form, of all the things that were done in the commit.
 
 # Pull Requests
-Make sure the branch runs properly before creating a pull request (so that Travis doesn't need to work for nothing)
+Make sure the branch runs properly before creating a pull request (so that Travis doesn't work for nothing)
 ## Title
 The title should be EXACTLY the same as the issue/story it is solving.
 ## Body
