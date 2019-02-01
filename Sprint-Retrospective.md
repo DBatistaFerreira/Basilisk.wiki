@@ -3,7 +3,7 @@
 Friday, February 1st, 2018
 
 ## Absents
-* Michael Shuhaibar
+* Michael Shuhaibar 👎 
 
 ## What we did this sprint?
 * Set up the GitHub Wiki, Projects, Meetings.
