@@ -1,4 +1,4 @@
-### Meetings
+# Meetings
 
 ## [Project Planning](https://github.com/Pwnagebird/Basilisk/wiki/1---Project-Planning-(2-Hour-Meeting))
 * 2 Hour meeting
