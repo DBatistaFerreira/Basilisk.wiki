@@ -68,7 +68,6 @@ Friday, February 1st, 2018
    * Good communication
    * Meetings are great and we are not messing around 👍 efficient
    * Framework is good
-* Luigi Besani Urena
 
 ## What went wrong?
 * Daniel Batista-Ferreira
@@ -102,25 +101,16 @@ Friday, February 1st, 2018
   * Figure out a better scheduling system for our tickets. 
 * Cristian Aldea
   * Better documentation COMMENT ON YOUR TICKETS, USE THE WIKI
-* Cong Vinh Vu
 * Nick Eliopoulos
   * Communicate more with scheduling 
 * Najim Ghafourzadeh
    * Include CSS and SASS to our Vaadin to increase our design 
 * Michael Teolis
    * Need to coordinate better so the blocked tasks are dealt with at an appropriate time 
-* Luigi Besani Urena
-
 
 ## What questions do you have?
-* Jake Bedard
 * Gregory Cao
    * Are we gonna use HTML Vaadin for the Front End at all? 
-* Cristian Aldea
-* Cong Vinh Vu
-* Nick Eliopoulos
-* Najim Ghafourzadeh
-* Michael Teolis
-* Luigi Besani Urena
+
 
 
