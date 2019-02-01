@@ -10,7 +10,7 @@
   * [Sprint 1](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-1)
     * [1 Project Planning](https://github.com/Pwnagebird/Basilisk/wiki/1---Project-Planning-(2-Hour-Meeting))
     * [2 Sprint Planning](https://github.com/Pwnagebird/Basilisk/wiki/2---Sprint-Planning-(1-Hour-Meeting))
-    * [3 Retrospective](https://github.com/Pwnagebird/Basilisk/wiki/3---Sprint-Retrospective)
+    * [3 Sprint Retrospective](https://github.com/Pwnagebird/Basilisk/wiki/3---Sprint-Retrospective)
     * [4 Scrums](https://github.com/Pwnagebird/Basilisk/wiki/4---Scrums)
   * [Sprint 2](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-2)
   * [Sprint 3](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-3)
