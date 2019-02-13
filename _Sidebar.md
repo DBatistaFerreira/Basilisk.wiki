@@ -17,4 +17,4 @@
   * [Sprint 4](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-4)
 * [Roadmap](https://github.com/Pwnagebird/Basilisk/wiki/Roadmap)
 * [Database](https://github.com/Pwnagebird/Basilisk/wiki/Database)
-* [Testing](https://github.com/Pwnagebird/Basilisk/wiki/Testing)
+* [Suggested Improvements](https://github.com/Pwnagebird/Basilisk/wiki/Suggested-Improvements)
