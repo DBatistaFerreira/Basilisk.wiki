@@ -1,5 +1,3 @@
-
-# 2 - Sprint Planning (1 Hour Meeting)
 ## Date
 * February 2nd, 2019
 * 9 to 10pm
