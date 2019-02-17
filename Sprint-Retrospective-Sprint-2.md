@@ -1,6 +1,3 @@
-
-# Sprint Retrospective
-
 ## Time
 1:15 to 1:45 
 Friday, February 15st, 2018
