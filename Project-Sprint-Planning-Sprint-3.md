@@ -12,6 +12,7 @@
 * Completion Goals of this Sprint
 * Ticket Explanations and Goals
 * Unit Tests
+* Final Message From Teamlead
 
 ## Completion Goals of this Sprint
 * What we will complete this sprint?
