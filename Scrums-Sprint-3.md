@@ -1,7 +1,6 @@
 # Scrum 1 (30 Minutes)
 
 ## Absents
-* Nick Eliopoulous 👎 
 * Michael Teolis 👎 
 * Michael Shuhaibar 👎 
 * Cong Vinh 👎 
