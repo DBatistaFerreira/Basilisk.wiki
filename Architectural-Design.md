@@ -1,3 +1,6 @@
+## Architectural Design Block Diagram
+![](https://image.prntscr.com/image/gAw5-O5EQaKFZOWCVB_kLw.png)
+
 ## Design
 * So the general idea of MVC is to have no coupling with each layer. The view would communicate with the back end with HTTP Requests  and the back end Controllers would be just an API.  I worked a lot with MVC at my internship but we just can't do this if we have Vaadin. MVP comes in and saves us from this.
 
@@ -9,7 +12,7 @@
 
 * So for our example so I can better explain it to you I will use 5 classes. So lets look at the MODEL-VIEW-PRESENTER
 
-## Model
+## Model (Yellow)
 _User.java_
 * This would be our POJO. Would have absolutely no functionality except the variables and getters and setters. This is simply our information about the object User
 
@@ -20,7 +23,7 @@ _UserRepository.java_
     List<Customer> findByLastNameStartsWithIgnoreCase(String lastName);
 }`
 
-## View
+## View (Blue)
 _ProfileView.java_
 * This would be annotated with the Vaadin annotation @Route("Profile"). So when we connect to our website  (localhost:8080/profile) this View will show!
 
@@ -32,7 +35,7 @@ _ProfileView.java_
 
 * This will ultimately be the database for User. With whatever database we decide to use, it will auto generate  the tables for us. Each User will have one of its variables annotated with @Id and that will be the id in the table for that user. It can be anything, Long, String, Int. In our User class we just defined a Long ID and annotated it with the @Id
 
-## Presenter
+## Presenter (Green)
 _ProfilePresenter.java_
 * This method, will simply be a communication link. We will do 3 things in these presenter classes
 1. Grab the data (if there is from front end)
