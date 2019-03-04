@@ -1,6 +1,8 @@
 ## Architectural Design Block Diagram
 ![](https://image.prntscr.com/image/gAw5-O5EQaKFZOWCVB_kLw.png)
 
+***
+
 ## Design
 * So the general idea of MVC is to have no coupling with each layer. The view would communicate with the back end with HTTP Requests  and the back end Controllers would be just an API.  I worked a lot with MVC at my internship but we just can't do this if we have Vaadin. MVP comes in and saves us from this.
 
