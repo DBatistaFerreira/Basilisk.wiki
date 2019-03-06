@@ -1,6 +1,8 @@
 ## Architectural Design Block Diagram
 ![](https://image.prntscr.com/image/gAw5-O5EQaKFZOWCVB_kLw.png)
 
+## MVP
+![](https://cdn-images-1.medium.com/max/1600/1*p2JvbgEir0BusDiiVHMvIA.png)
 ***
 
 ## Design
