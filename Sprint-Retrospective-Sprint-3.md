@@ -3,6 +3,7 @@
 Friday, March 8th, 2019
 
 ## Absents
+* No One! 🥇 
 
 ## What we did this sprint?
 * Can now create accounts via the sign up on the first page
