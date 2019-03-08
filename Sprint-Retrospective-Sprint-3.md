@@ -1,8 +1,9 @@
 ## Time
 12:45 to 1:45 
-Friday, February 15st, 2018
+Friday, March 8th, 2019
 
 ## Absents
+ * Michael Shuhaibar
 
 ## What we did this sprint?
 * Can now create accounts via the sign up on the first page
