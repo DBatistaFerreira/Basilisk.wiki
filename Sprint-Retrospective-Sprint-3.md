@@ -3,7 +3,6 @@
 Friday, March 8th, 2019
 
 ## Absents
- * Michael Shuhaibar
 
 ## What we did this sprint?
 * Can now create accounts via the sign up on the first page
@@ -77,6 +76,11 @@ Friday, March 8th, 2019
    * We made it this far, got lots of stuff done 
    * Project looking really sick 
 
+* Michael Shuhaibar
+   * Communication was good
+   * Amount of work being divided was good
+   * Got 2 commits done
+
 ## What went wrong?
 * Daniel Batista-Ferreira
    * Finished way too late on wednesday night
@@ -107,6 +111,9 @@ Friday, March 8th, 2019
 * Luigi Besani Urena
    * Couldve been around more
 
+* Michael Shuhaibar
+   * Nothing!
+
 ## What can we improve on?
 * Daniel Batista-Ferreira
    * More communication via discord. We need to know whats going on so we can catch errors early!
@@ -123,3 +130,8 @@ Friday, March 8th, 2019
 
 * Luigi Besani Urena
    * Showing up more
+
+* Michael Shuhaibar
+   * Getting more expertise 
+   * Being more independent 
+  
