@@ -40,14 +40,41 @@ Friday, February 15st, 2018
    * Unit Tests are pretty good
 
 * Jake Bedard
+   * We got everything done
+   * All tickets on time
+   * We didn't move anything to sprint 4
+
 * Gregory Cao
+   * We got everything done
+   * I should unselect reformat code when im trying to format code my way
+   * Comment stuff went smoothly 
+  
 * Cristian Aldea
+   * Databases changes went really well
+   * No complications with DB
+   * Happy we managed to get tweet and retweet easily in the component
+   * Everybody finished all work 
+
 * Nick Eliopoulos
+   * We got all the tickets done
+   * Everyone learned something new
+   * Did all requirements 
+
 * Najim Ghafourzadeh
+   * Everyone got all their tickets done on time
+   * Figured out how to do dig in to vaadin components
+  
 * Michael Teolis
-* Luigi Besani Urena
+   * Everyone did all their tickets
+   * We had a lot of work for everyone
+
 * Cong Vinh Vu
-* Michael Shuhaibar
+   * Everything went well
+   * All work was done
+
+* Luigi Besani Urena
+   * We made it this far, got lots of stuff done 
+   * Project looking really sick 
 
 ## What went wrong?
 * Daniel Batista-Ferreira
@@ -56,15 +83,28 @@ Friday, February 15st, 2018
    * Deployment was kind of a mess
    * I didn't hear from some people for over a week
 
-* Jake Bedard
 * Gregory Cao
+   * Kept committing the same format 
+ 
 * Cristian Aldea
+   * Response time for communication
+  
 * Nick Eliopoulos
+   * Deleting should've been a sprint 3 ticket
+
 * Najim Ghafourzadeh
+   * Wasted a lot of time figuring out vaadin
+   * Finished ticket way too late on wednesday 
+
 * Michael Teolis
-* Luigi Besani Urena
+   * The epic fail PR early deployment to master 
+   * Communicationalization 
+
 * Cong Vinh Vu
-* Michael Shuhaibar
+   * Home page needs to be done in sprint 4 instead of 3
+
+* Luigi Besani Urena
+   * Couldve been around more
 
 ## What can we improve on?
 * Daniel Batista-Ferreira
@@ -72,14 +112,13 @@ Friday, February 15st, 2018
    * Getting work done quicker 
 
 * Jake Bedard
-* Gregory Cao
-* Cristian Aldea
+   * Response time for communication 
+
 * Nick Eliopoulos
+   * Coordination 
+
 * Najim Ghafourzadeh
-* Michael Teolis
+   * Next sprint the front end should all meet and have a common font and color should be the same
+
 * Luigi Besani Urena
-* Cong Vinh Vu
-* Michael Shuhaibar
-
-## Questions? 
-
+   * Showing up more
