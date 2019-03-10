@@ -5,8 +5,8 @@
 * 9:00 to 10:00 pm
 
 ## Absences 
-* Luigi Besani Urena
-* Jake Bedard
+* Luigi Besani Urena ✖️ 
+* Jake Bedard ✖️ 
 
 ## Rundown 
 * Completion Goals of this Sprint
