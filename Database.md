@@ -4,7 +4,7 @@
 2) In your browser type "localhost:8080/h2-console
 3) Log in
    * URL=jdbc:h2:./src/main/resources/BaskDB
-   * Username = Admin
+   * Username = admin
    * Password = vyeAZKyYGRw2P9V
 4) Click on your table on the left and then run the command.
 
