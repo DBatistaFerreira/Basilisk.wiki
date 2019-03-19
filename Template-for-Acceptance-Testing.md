@@ -8,7 +8,9 @@ Acceptance Testing for User Story BASK#:
 ...
 
 All acceptance tests passed. 
+
 OR
+
 Some acceptance tests failed:
 - Failed Test 1
 - ...
