@@ -1,4 +1,4 @@
-Acceptance Testing for User Story BASK#
+Acceptance Testing for User Story BASK#:
 
 | Action | Expected Result | Actual Result |
 | --- | --- | --- |
