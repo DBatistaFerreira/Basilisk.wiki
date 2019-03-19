@@ -13,7 +13,7 @@ A list, in point form, of things that needed to be added such as dependencies an
 # Commits
 Always make sure you only stage files that you changed and not files that the were auto generated.
 ## Header
-The header needs to follow the following template: "BASK\[X\] (Issue \[Y\]): Title"
+The header needs to follow the following template: "BASK\[X\] (Issue #\[Y\]): Title"
 * Where \[X\] is the tag number for the issue you're working on (Given by us)
 * Where \[Y\] is the issue number given by Github. Example:
 
