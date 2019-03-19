@@ -24,5 +24,5 @@
   * [Sprint 4](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-4)
 * [Roadmap](https://github.com/Pwnagebird/Basilisk/wiki/Roadmap)
 * [Database](https://github.com/Pwnagebird/Basilisk/wiki/Database)
-* [Template for Acceptance Testing])(https://github.com/Pwnagebird/Basilisk/wiki/Template-for-Acceptance-Testing)
+* [Template for Acceptance Testing](https://github.com/Pwnagebird/Basilisk/wiki/Template-for-Acceptance-Testing)
 * [Suggested Improvements](https://github.com/Pwnagebird/Basilisk/wiki/Suggested-Improvements)
