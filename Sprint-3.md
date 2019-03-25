@@ -4,10 +4,10 @@
 * n + v + x + z Hours
 
 ### [Project Planning](https://github.com/Pwnagebird/Basilisk/wiki/Project-Planning-Sprint-3)
-* n Hours
+* 2 Hours
 
 ### [Sprint Planning](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-Planning-Sprint-3)
-* v Hour
+* 1 Hour
 
 ### [Sprint Retrospective](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-Retrospective-Sprint-3)
 * x Mins
