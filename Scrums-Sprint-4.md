@@ -50,6 +50,7 @@
 * Everyone will have to approve of it before it can be handed in (will keep updated on discord about that)
 
 ## Questions or Concerns
+* No Questions or Concerns 
 
 ## Final Message from the Team Lead
 * Was a pleasure working with you all, through the bad times and good, we got a lot of stuff done. I am honestly impressed with all our work and I hope you all are too. Lets finish the rest of the sprint and all our reports! I hope we all came out of this experience as a good thing and have learned many things. Thank you everyone. You're all awesome! <3 
