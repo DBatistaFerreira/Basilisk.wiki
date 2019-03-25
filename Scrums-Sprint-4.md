@@ -7,6 +7,7 @@
 ## Absents
 * Najim (Family Emergency)
 * Michael (Family Event) 
+* Luigi (Sick) 
 
 ## Rundown
 * What has been done
