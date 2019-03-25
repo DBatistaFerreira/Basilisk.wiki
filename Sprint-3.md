@@ -1,7 +1,7 @@
 # Meetings
 
 ### Total Hours of Meeting in Sprint
-* n + v + x + z Hours
+* 4.5 hours
 
 ### [Project Planning](https://github.com/Pwnagebird/Basilisk/wiki/Project-Planning-Sprint-3)
 * 2 Hours
@@ -10,7 +10,7 @@
 * 1 Hour
 
 ### [Sprint Retrospective](https://github.com/Pwnagebird/Basilisk/wiki/Sprint-Retrospective-Sprint-3)
-* x Mins
+* 1 Hour
 
 ### [Scrums](https://github.com/Pwnagebird/Basilisk/wiki/Scrums-Sprint-3)
-* z Mins in Total
+* 30 Mins in Total
