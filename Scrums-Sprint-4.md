@@ -1,7 +1,12 @@
 # Scrum 1 (30 Minutes)
 
+## Time 
+* Sunday, March 24, 2019
+* 9:00 - 9:30 pm  
+
 ## Absents
-* 
+* Najim (Family Emergency)
+* Michael (Family Event) 
 
 ## Rundown
 * What has been done
