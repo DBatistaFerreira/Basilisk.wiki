@@ -5,9 +5,10 @@
 * 9:00 - 9:30 pm  
 
 ## Absents
-* Najim (Family Emergency)
-* Michael (Family Event) 
-* Luigi (Sick) 
+* Najim Ghafourzadeh (Family Emergency)
+* Michael Teolis (Family Event) 
+* Luigi Besani Urena (Sick) 
+* Michael Shuhaibar (Unknown)
 
 ## Rundown
 * What has been done
