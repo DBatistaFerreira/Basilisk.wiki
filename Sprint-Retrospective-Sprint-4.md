@@ -40,23 +40,3 @@ Friday, March 29th, 2019
 * OUTLINE: https://docs.google.com/presentation/d/1FoLhrvqOHzMgRl8HAAqb9r2bVl9K__LasGY7MArjeTo/edit#slide=id.p3
 * Team Lead, Tech lead and 1 other developer will handle the report to remove any overlap and hassle of trying to organize a powerpoint over 10 people. 
 * Everyone will have to approve of it before it can be handed in (will keep updated on discord about that)
-
-## What went well?
-* Daniel Batista-Ferreira
-* Gregory Cao
-* Cristian Aldea
-* Nick Eliopoulos
-* Najim Ghafourzadeh
-* Michael Teolis
-* Cong Vinh Vu
-
-## What went wrong?
-* Daniel Batista-Ferreira
-* Gregory Cao
-* Cristian Aldea
-* Nick Eliopoulos
-* Najim Ghafourzadeh
-* Michael Teolis
-* Cong Vinh Vu
-
-## Any Questions?
